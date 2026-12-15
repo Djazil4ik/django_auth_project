@@ -56,3 +56,4 @@ htmlcov/
 # Migrations (опционально, можно убрать из .gitignore)
 # */migrations/*.py
 # !*/migrations/__init__.py
+*.zip
